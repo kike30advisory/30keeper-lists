@@ -1,0 +1,11 @@
+{
+  "adult": {"domains": 102273, "sha256": "12d4147af16b8966c1290fb15a9c0198a4278e899c0f2d73a45c3edce8ff911a", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw-onlydomains.txt", "status": "ok"},
+  "gambling": {"domains": 712230, "sha256": "e3c63a855ffc1157f08a3e4daba745cd3b9a74c61c108f8deadfc3f0a0ab2d21", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling-onlydomains.txt", "status": "ok"},
+  "social": {"domains": 8079, "sha256": "08040cd24ce449eae92d33173c9e0244cc1c0dc570d1c8c9d9fc2a4c0730bf28", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/social-onlydomains.txt", "status": "ok"},
+  "threats": {"domains": 289489, "sha256": "30081eba0882248b8a14069af32343f3fc48744dd3518e236cc2ca8bf4d52423", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.medium-onlydomains.txt", "status": "ok"},
+  "dating": {"domains": 10549, "sha256": "6a65fe63dceffd4483306161c7c08a7e38e84ad2a4468b4cb98dd6b927fbcadd", "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/blacklists/dating/domains", "status": "ok"},
+  "piracy": {"domains": 62787, "sha256": "3b715c7d5b05598a02594eecc08229777be7e7349f582ae295932887f7944c30", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy-onlydomains.txt", "status": "ok"},
+  "gaming": {"domains": 33741, "sha256": "3abb09e9ab78613772c19e39b25a9c487761fbe6f9690a149ec03a02e26752a5", "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/blacklists/games/domains", "status": "ok"},
+  "bypass": {"domains": 15293, "sha256": "9ba12add4d8c88fb083068a5b0bbc3adfb63f60a2ed0c47aad10a6a6d42fed49", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt", "status": "ok"},
+  "date": "2026-12-15T11:59:56Z"
+}
