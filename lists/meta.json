@@ -1,0 +1,13 @@
+{
+  "adult": {"domains": 316340, "sha256": "ec36808a068e1a1b7f15978ee2124e9d6a2870fe2bc00cff8083c9d0e8c05530", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw-onlydomains.txt", "status": "ok"},
+  "gambling": {"domains": 735097, "sha256": "c17bbb3c57aad52371b95cbf50a68dc69e5b686e6b22e5f3b3eb880f23a6228b", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling-onlydomains.txt", "status": "ok"},
+  "social": {"domains": 8312, "sha256": "84249334bcfa4c1e3ab5edeba2485947c289a21bceb5a5e4f7b3cf7e636f31c3", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/social-onlydomains.txt", "status": "ok"},
+  "threats": {"domains": 284743, "sha256": "ca4fd63cb4e99a79cbb793cefb7c04d185022203ed023cd087e56ec79ab9f1dd", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.medium-onlydomains.txt", "status": "ok"},
+  "phishing": {"domains": 393366, "sha256": "67dfb88c38ffe88fc8143d044b3aae0047f9d121cd88d13d15f101d8e0cc40ce", "source": "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt", "status": "fuente no disponible: se conserva la anterior"},
+  "scams": {"domains": 9681, "sha256": "c99d39fdaed5b82aba216cd21e18bd7759dfcab0948bd9dcb83b1d3a780240e3", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt", "status": "ok"},
+  "dating": {"domains": 10549, "sha256": "6a65fe63dceffd4483306161c7c08a7e38e84ad2a4468b4cb98dd6b927fbcadd", "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/blacklists/dating/domains", "status": "ok"},
+  "piracy": {"domains": 64283, "sha256": "15865f8b673db1aa9aab8df9e37a14e1e4f46beaeac4d74f7c43b0312f14c69b", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy-onlydomains.txt", "status": "ok"},
+  "gaming": {"domains": 33741, "sha256": "3abb09e9ab78613772c19e39b25a9c487761fbe6f9690a149ec03a02e26752a5", "source": "https://raw.githubusercontent.com/olbat/ut1-blacklists/master/blacklists/games/domains", "status": "ok"},
+  "bypass": {"domains": 15453, "sha256": "7c10ff1b3b825678cc8b303ebd07a1bc642ce2fdda38a71b0ab416b57b3cd0de", "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt", "status": "ok"},
+  "date": "2026-12-23T10:23:58Z"
+}
