@@ -1,0 +1,49 @@
+name: copia-diaria-listas
+
+on:
+  schedule:
+    - cron: '17 3 * * *'   # todos los días a las 03:17 UTC
+  workflow_dispatch:        # y a mano, desde la pestaña Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descargar y comprobar las listas
+        run: bash mirror.sh
+
+      # La rama main guarda solo la copia más reciente (un único commit, para
+      # que el repositorio no crezca cada día). El historial va en Releases.
+      - name: Publicar la copia de hoy
+        run: |
+          git config user.name  "30 Keeper (copia diaria)"
+          git config user.email "info@30advisory.com"
+          git checkout --orphan nueva
+          git add -A
+          git commit -q -m "Listas del $(date -u +%Y-%m-%d)"
+          git push -f origin nueva:main
+
+      # Historial: una versión (Release) por día con todas las listas en un
+      # .tar.gz; se conservan las de los últimos 30 días.
+      - name: Guardar la copia del día en Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(date -u +%Y-%m-%d)
+          tar -czf "listas-$day.tar.gz" lists
+          gh release delete "lists-$day" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "lists-$day" "listas-$day.tar.gz" --title "Listas del $day" --notes "Copia diaria de las listas de 30 Keeper. Ver lists/meta.json."
+          cutoff=$(date -u -d '30 days ago' +%Y-%m-%d)
+          gh release list --limit 200 --json tagName --jq '.[].tagName' | while read -r tag; do
+            d=${tag#lists-}
+            [[ "$d" < "$cutoff" ]] && gh release delete "$tag" --yes --cleanup-tag || true
+          done
